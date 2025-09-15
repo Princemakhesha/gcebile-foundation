@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="shortcut icon" type="image/png" href="assests/favicon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stories | Gcebile Dlamini Foundation</title>
+    <meta name="description" content="Hear the quiet voices of those we walk beside — through art, resilience, and the courage to be seen. No filters. No edits. Just truth.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+  <style>
+                /* Preloader container */
+        #preloader {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.97);
+            /* White background with transparency */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            top: 13px;
+        }
+
+        /* Logo animation */
+        @keyframes pulseZoom {
+            0% {
+                transform: scale(1);
+                opacity: 1;
+            }
+
+            50% {
+                transform: scale(1.3);
+                opacity: 0.6;
+            }
+
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        /* Apply pulse & zoom effect */
+        #preloader img {
+            width: 150px;
+            height: auto;
+            animation: pulseZoom 2s ease-in-out infinite;
+        }
+
+        /* Hide the preloader after the content is loaded */
+        body.loaded #preloader {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <img src="assests/favicon.png" alt="Loading...">
+    </div>
+
+    <script>
+        // Add a dynamic timeout for hiding the preloader
+        window.addEventListener("load", function () {
+            const minLoadTime = 3000; // Minimum load time in milliseconds
+            setTimeout(function () {
+                document.body.classList.add('loaded');
+            }, minLoadTime); // Always wait at least 2 seconds
+        });
+    </script>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container flex">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Gcebile Dlamini Foundation Logo">
+            </a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="mission.html">Mission & Vision</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="get-involved.html">Get Involved</a></li>
+                    <li><a href="donate.html" class="btn btn-primary">Donate</a></li>
+                </ul>
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- BREADCRUMBS -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.html">Home</a> <span>›</span> Stories
+        </div>
+    </div>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero" style="background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.9)), url('images/hero.jpg'); height: 180px; display: flex; align-items: center; color: white; text-align: center;">
+        <div class="container">
+            <h1>Hear Their Voices</h1>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <section class="stories-section" style="padding: 100px 0; background-color: #000000; color: #e0e0e0;">
+        <div class="container">
+            <div class="stories-content">
+
+                <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 50px; text-align: center;">
+                    These are not stories we tell.<br>
+                    These are voices we hold.
+                </p>
+
+                <!-- STORY 1 -->
+                <div class="story-card">
+                    <div class="story-image">
+                        <img src="images/story1.jpg" alt="A young girl singing in a community hall" loading="lazy">
+                    </div>
+                    <div class="story-text">
+                        <p>
+                            I used to hide behind my hair.  
+                            I thought if I stayed small, no one would notice me.  
+                            But in the theatre group, Gcebile didn’t ask me to speak.  
+                            She asked me to *be*.  
+                            One day, I sang a song about my mother leaving.  
+                            No one clapped.  
+                            But someone nodded.  
+                            And for the first time… I didn’t feel invisible.
+                        </p>
+                        <p style="font-style: italic; margin-top: 20px; color: #D4AF37; border-top: 1px solid rgba(212, 175, 55, 0.2); padding-top: 15px;">
+                            — A girl from Hillbrow, age 14
+                        </p>
+                    </div>
+                </div>
+
+                <!-- STORY 2 -->
+                <div class="story-card">
+                    <div class="story-image">
+                        <img src="images/story2.jpg" alt="An elderly woman holding a handmade blanket" loading="lazy">
+                    </div>
+                    <div class="story-text">
+                        <p>
+                            My husband died in the mines.  
+                            My son left for Johannesburg.  
+                            I was alone with nothing but a radio and memories.  
+                            Then they came — with drums, with cloth, with questions.  
+                            “What do you remember?” they asked.  
+                            I told them about the songs my mother sang while washing clothes.  
+                            They wove those songs into blankets.  
+                            Now, when I wrap myself in one…  
+                            I don’t feel alone anymore.
+                        </p>
+                        <p style="font-style: italic; margin-top: 20px; color: #D4AF37; border-top: 1px solid rgba(212, 175, 55, 0.2); padding-top: 15px;">
+                            — An elder from KwaZulu-Natal, age 72
+                        </p>
+                    </div>
+                </div>
+
+                <!-- STORY 3 -->
+                <div class="story-card">
+                    <div class="story-image">
+                        <img src="images/story3.jpg" alt="A group of women laughing together in a workshop" loading="lazy">
+                    </div>
+                    <div class="story-text">
+                        <p>
+                            I was told I couldn’t work because of my disability.  
+                            That I was too slow. Too quiet. Too much.  
+                            The sewing cooperative didn’t care about my legs.  
+                            They cared about my hands.  
+                            I learned to stitch patterns from old dresses.  
+                            Now, I teach others.  
+                            Last week, a girl said, “Your hands are magic.”  
+                            I didn’t know I had magic.  
+                            Until they showed me.
+                        </p>
+                        <p style="font-style: italic; margin-top: 20px; color: #D4AF37; border-top: 1px solid rgba(212, 175, 55, 0.2); padding-top: 15px;">
+                            — Naledi, founder of “The Hands That Remember”
+                        </p>
+                    </div>
+                </div>
+
+                <!-- STORY 4 -->
+                <div class="story-card">
+                    <div class="story-image">
+                        <img src="images/story4.jpg" alt="A child drawing on a wall during an art session" loading="lazy">
+                    </div>
+                    <div class="story-text">
+                        <p>
+                            I draw pictures of my father.  
+                            He never came back from the hospital.  
+                            Everyone says he’s gone.  
+                            But I draw him smiling.  
+                            I draw him holding my hand.  
+                            When I show my drawings to the team, they don’t say, “He’s dead.”  
+                            They say, “Tell us what he liked.”  
+                            So I tell them.  
+                            And then, I draw again.
+                        </p>
+                        <p style="font-style: italic; margin-top: 20px; color: #D4AF37; border-top: 1px solid rgba(212, 175, 55, 0.2); padding-top: 15px;">
+                            — A boy, age 9, Durban
+                        </p>
+                    </div>
+                </div>
+
+                <!-- STORY 5 -->
+                <div class="story-card">
+                    <div class="story-image">
+                        <img src="images/story5.jpg" alt="A volunteer listening as a man speaks softly" loading="lazy">
+                    </div>
+                    <div class="story-text">
+                        <p>
+                            I used to sleep under the bridge.  
+                            People called me crazy.  
+                            They threw bottles at me.  
+                            One day, a woman sat beside me.  
+                            Didn’t speak. Didn’t offer food.  
+                            Just held my hand.  
+                            After three hours, I whispered, “I miss my daughter.”  
+                            She didn’t fix it.  
+                            She didn’t try to make me better.  
+                            She just said, “I’m here.”  
+                            That’s all I needed.
+                        </p>
+                        <p style="font-style: italic; margin-top: 20px; color: #D4AF37; border-top: 1px solid rgba(212, 175, 55, 0.2); padding-top: 15px;">
+                            — A man who walks the streets of Johannesburg
+                        </p>
+                    </div>
+                </div>
+
+                <h2 style="text-align: center; margin: 80px 0 60px; color: #D4AF37; font-size: 2rem; border-top: 1px solid rgba(212, 175, 55, 0.2); padding-top: 40px;">
+                    These are not stories we collect.<br>
+                    These are lives we witness.
+                </h2>
+
+                <p style="font-size: 1.3rem; line-height: 1.7; margin-top: 80px; text-align: center; font-style: italic; color: #ccc; border-top: 1px solid rgba(212, 175, 55, 0.2); padding-top: 40px;">
+                    You don’t need to fix them.<br>
+                    Just be here.
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-column">
+                <a href="index.html" class="logo footer-logo">
+                    <img src="images/logo.png" alt="Gcebile Dlamini Foundation Logo">
+                    <!-- <span>Gcebile Dlamini Foundation</span> -->
+                </a>
+                <p>Committed to empowering marginalized communities through education, health, and economic justice —
+                    rooted in compassion and local leadership.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/1Cvf7uAy1C/?mibextid=wwXIfr" aria-label="Facebook"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.tiktok.com/@gcebiledlaminifou?_t=ZS-8zkmNgkNmF6&_r=1" aria-label="TikTok"><i
+                            class="fab fa-tiktok"></i></a>
+                    <a href="https://www.instagram.com/gcebiledlaminifoundation?igsh=bXZoNGpqc3FtMzJw"
+                        aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="mission.html">Mission & Vision</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="get-involved.html">Get Involved</a></li>
+                    <li><a href="donate.html">Donate</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <address>
+                    159 North Road, Roseacre<br>
+                    Johannesburg<br>
+                    South Africa<br>
+                    2197<br>
+                    <br>
+                    Email: <a href="mailto:gcebile@gmail.com">gcebile@gmail.com</a><br>
+                    Phone: <a href="tel:+27311234567">+27 72 181 5005</a>
+                </address>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>
+                &copy; 2025 Gcebile Dlamini Foundation. All Rights Reserved. |
+                <a href="privacy.html">Privacy Policy</a> |
+                <a href="terms.html">Terms of Use</a>
+            </p>
+            <p class="attribution">
+                Made with <span class="heart">❤️</span> by
+                <a href="https://www.semtexagency.co.za/" target="_blank" rel="noopener noreferrer">Semtex Agency</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+    <style>
+        /* ===== STORIES PAGE STYLING ===== */
+        .stories-section {
+            padding: 100px 0;
+            background-color: #000000;
+            color: #e0e0e0;
+        }
+
+        .stories-content h2 {
+            color: #D4AF37;
+            font-size: 2.2rem;
+            margin-bottom: 30px;
+            font-weight: 700;
+            letter-spacing: -0.2px;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+            padding-bottom: 10px;
+        }
+
+        .stories-content p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 25px;
+            color: #e0e0e0;
+        }
+
+        .story-card {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            margin: 80px 0;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+            padding-bottom: 60px;
+        }
+
+        .story-image {
+            width: 100%;
+            height: 350px;
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .story-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .story-image img:hover {
+            transform: scale(1.02);
+        }
+
+        .story-text {
+            background: rgba(212, 175, 55, 0.05);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            border-radius: 12px;
+            padding: 35px;
+            margin-top: -10px;
+        }
+
+        .story-text p {
+            margin-bottom: 18px;
+            color: #e0e0e0;
+            font-size: 1.05rem;
+        }
+
+        .story-text p:last-of-type {
+            margin-top: 20px;
+            font-style: italic;
+            color: #D4AF37;
+            border-top: 1px solid rgba(212, 175, 55, 0.2);
+            padding-top: 15px;
+            font-size: 1rem;
+        }
+
+        .stories-content p:last-of-type {
+            margin-top: 80px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(212, 175, 55, 0.2);
+            font-style: italic;
+            color: #ccc;
+            font-size: 1.3rem;
+            text-align: center;
+            letter-spacing: 0.5px;
+        }
+
+        @media (max-width: 768px) {
+            .story-card {
+                gap: 20px;
+                margin: 60px 0;
+            }
+            .story-image {
+                height: 280px;
+            }
+            .story-text {
+                padding: 25px;
+            }
+            .stories-content p:last-of-type {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</body>
+</html>

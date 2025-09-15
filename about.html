@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="shortcut icon" type="image/png" href="assests/favicon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Gcebile Dlamini Foundation</title>
+    <meta name="description" content="Learn about the founding members, vision, and mission of the Gcebile Dlamini Foundation — where art becomes justice, and community becomes home.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+  <style>
+                /* Preloader container */
+        #preloader {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.97);
+            /* White background with transparency */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            top: 13px;
+        }
+
+        /* Logo animation */
+        @keyframes pulseZoom {
+            0% {
+                transform: scale(1);
+                opacity: 1;
+            }
+
+            50% {
+                transform: scale(1.3);
+                opacity: 0.6;
+            }
+
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        /* Apply pulse & zoom effect */
+        #preloader img {
+            width: 150px;
+            height: auto;
+            animation: pulseZoom 2s ease-in-out infinite;
+        }
+
+        /* Hide the preloader after the content is loaded */
+        body.loaded #preloader {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <img src="assests/favicon.png" alt="Loading...">
+    </div>
+
+    <script>
+        // Add a dynamic timeout for hiding the preloader
+        window.addEventListener("load", function () {
+            const minLoadTime = 3000; // Minimum load time in milliseconds
+            setTimeout(function () {
+                document.body.classList.add('loaded');
+            }, minLoadTime); // Always wait at least 2 seconds
+        });
+    </script>
+
+    <!-- HEADER — EXACTLY AS ON HOMEPAGE -->
+    <header class="header">
+        <div class="container flex">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Gcebile Dlamini Foundation Logo">
+            </a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="mission.html">Mission & Vision</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="get-involved.html">Get Involved</a></li>
+                    <li><a href="donate.html" class="btn btn-primary">Donate</a></li>
+                </ul>
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- BREADCRUMBS -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.html">Home</a> <span>›</span> About Us
+        </div>
+    </div>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero" style="background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.9)), url('images/hero.jpg'); height: 180px; display: flex; align-items: center; color: white; text-align: center;">
+        <div class="container">
+            <h1>About Us</h1>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <section class="about-section" style="padding: 100px 0; background-color: #000000; color: #e0e0e0;">
+        <div class="container">
+            <div class="about-content">
+
+                <!-- FOUNDING STORY -->
+                <div class="section">
+                    <h2>The Birth of a Movement</h2>
+                    <p>
+                        The Gcebile Dlamini Foundation was born in 2023 — not from policy, but from purpose. 
+                        It emerged after years of quiet work in the heart of Johannesburg’s Hillbrow, 
+                        where Gcebile Dlamini, acclaimed Community Theatre thespian, walked beside youth, 
+                        older persons, and those society had forgotten.
+                    </p>
+                    <p>
+                        For twelve years, she did not wait for permission. She taught herself to speak 
+                        through movement, through voice, through silence. She worked with young people 
+                        with disabilities. She recorded their stories. She held space when no one else would.
+                    </p>
+                    <p>
+                        And then, she met others who had been walking the same path — silently, steadfastly.
+                    </p>
+                </div>
+
+                <!-- THE THREE FOUNDERS -->
+                <div class="founders-grid">
+                    <div class="founder">
+                        <h3>Gcebile Dlamini</h3>
+                        <p>
+                            A force in South African community theatre, Gcebile dedicated over a decade to 
+                            arts-based activism in Hillbrow. Her work transcended performance — becoming 
+                            therapy, testimony, and transformation. She built bridges between marginalized 
+                            youth and the institutions that refused to see them.
+                        </p>
+                    </div>
+                    <div class="founder">
+                        <h3>Nkosana Kubheka</h3>
+                        <p>
+                            A qualified teacher whose life changed during community service at the 
+                            Johannesburg Society for the Blind. He chose not to return to formal education, 
+                            but instead devoted himself to social inclusion — believing that every person, 
+                            regardless of ability, deserves dignity through creative expression.
+                        </p>
+                    </div>
+                    <div class="founder">
+                        <h3>Bessie Agnes Mmapula Gabashane</h3>
+                        <p>
+                            A creative arts administrator and musician with deep roots in South Africa’s 
+                            cultural landscape. Her experience across renowned arts spaces gave her the 
+                            vision to understand art not as entertainment — but as infrastructure: 
+                            the scaffolding upon which communities rebuild themselves.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- MISSION & VISION -->
+                <div class="section" id="mission">
+                    <h2>Our Mandate</h2>
+                    <p>
+                        Together, they formed a foundation not to lead, but to listen. 
+                        Not to teach, but to awaken.
+                    </p>
+                    <p>
+                        Their mandate is simple, yet radical:
+                    </p>
+                    <ul class="mandate-list">
+                        <li><strong>To provide community services through all arts forms</strong> — for youth, adults, older persons, and those living with disability.</li>
+                        <li><strong>To advocate for social issues</strong> — through performances, campaigns, and collaborative events that confront discrimination and ignite cohesion.</li>
+                        <li><strong>To motivate inclusion</strong> — by making art accessible, visible, and unapologetically human.</li>
+                        <li><strong>To collaborate</strong> — with organizations who share our belief that culture is the soil from which justice grows.</li>
+                    </ul>
+                </div>
+
+                <!-- PRIMARY OBJECTIVES -->
+                <div class="section">
+                    <h2>Aim, Vision & Purpose</h2>
+                    <div class="core-values">
+                        <div class="value">
+                            <h3>Aim</h3>
+                            <p>To use art as a tool to address social cohesion.</p>
+                        </div>
+                        <div class="value">
+                            <h3>Vision</h3>
+                            <p>To provide opportunities for communities to address social issues through arts activities — forming relationships between individuals, organisations, and cultural institutions to create educational change.</p>
+                        </div>
+                        <div class="value">
+                            <h3>Purpose</h3>
+                            <p>To develop arts skills for all communities so they may find a voice — nurturing innovation, creativity, and future leaders, to ensure equality within all communities.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SERVICES -->
+                <div class="section">
+                    <h2>Main Services</h2>
+                    <p>
+                        We offer more than programs. We offer presence.
+                    </p>
+                    <ul class="services-list">
+                        <li>Arts events and public performances</li>
+                        <li>Community awareness campaigns</li>
+                        <li>Social services integrated with creative expression</li>
+                        <li>Safe spaces for inspiration, dialogue, and healing</li>
+                        <li>Adaptive programs aligned with community needs — not funder priorities</li>
+                    </ul>
+                </div>
+
+                <!-- FINAL LINE -->
+                <div class="final-line">
+                    <p>
+                        We do not give charity.<br>
+                        We restore dignity.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+      <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-column">
+                <a href="index.html" class="logo footer-logo">
+                    <img src="images/logo.png" alt="Gcebile Dlamini Foundation Logo">
+                    <!-- <span>Gcebile Dlamini Foundation</span> -->
+                </a>
+                <p>Committed to empowering marginalized communities through education, health, and economic justice —
+                    rooted in compassion and local leadership.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/1Cvf7uAy1C/?mibextid=wwXIfr" aria-label="Facebook"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.tiktok.com/@gcebiledlaminifou?_t=ZS-8zkmNgkNmF6&_r=1" aria-label="TikTok"><i
+                            class="fab fa-tiktok"></i></a>
+                    <a href="https://www.instagram.com/gcebiledlaminifoundation?igsh=bXZoNGpqc3FtMzJw"
+                        aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="mission.html">Mission & Vision</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="get-involved.html">Get Involved</a></li>
+                    <li><a href="donate.html">Donate</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <address>
+                    159 North Road, Roseacre<br>
+                    Johannesburg<br>
+                    South Africa<br>
+                    2197<br>
+                    <br>
+                    Email: <a href="mailto:gcebile@gmail.com">gcebile@gmail.com</a><br>
+                    Phone: <a href="tel:+27311234567">+27 72 181 5005</a>
+                </address>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>
+                &copy; 2025 Gcebile Dlamini Foundation. All Rights Reserved. |
+                <a href="privacy.html">Privacy Policy</a> |
+                <a href="terms.html">Terms of Use</a>
+            </p>
+            <p class="attribution">
+                Made with <span class="heart">❤️</span> by
+                <a href="https://www.semtexagency.co.za/" target="_blank" rel="noopener noreferrer">Semtex Agency</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+    <style>
+        /* ===== CUSTOM STYLING FOR ABOUT PAGE ===== */
+        .about-section {
+            padding: 100px 0;
+            background-color: #000000;
+            color: #e0e0e0;
+        }
+
+        .about-content h2 {
+            color: #D4AF37;
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            font-weight: 700;
+            letter-spacing: -0.3px;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+            padding-bottom: 15px;
+        }
+
+        .about-content p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 25px;
+            color: #e0e0e0;
+        }
+
+        .about-content ul {
+            padding-left: 20px;
+            margin: 30px 0;
+        }
+
+        .about-content li {
+            margin-bottom: 15px;
+            color: #e0e0e0;
+            font-size: 1.05rem;
+            line-height: 1.7;
+        }
+
+       .mandate-list, .services-list {
+    padding-left: 0; /* ✅ Remove default padding */
+    margin: 30px 0;
+    list-style-type: none; /* ✅ KEY: Removes default browser bullets */
+}
+
+.mandate-list li, .services-list li {
+    margin-bottom: 15px;
+    position: relative;
+    padding-left: 20px;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #e0e0e0;
+}
+
+.mandate-list li:before, .services-list li:before {
+    content: '•';
+    color: #D4AF37; /* Gold */
+    position: absolute;
+    left: 0;
+    font-size: 1.5rem; /* Slightly larger for visual weight */
+    top: -2px;
+    pointer-events: none; /* Prevents interaction */
+}
+
+        .founders-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin: 60px 0;
+        }
+
+        .founder {
+            background: rgba(212, 175, 55, 0.05);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            border-radius: 12px;
+            padding: 30px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .founder:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.1);
+        }
+
+        .founder h3 {
+            color: #D4AF37;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .core-values {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin: 60px 0;
+        }
+
+        .value {
+            background: rgba(212, 175, 55, 0.05);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .value:hover {
+            transform: translateY(-5px);
+        }
+
+        .value h3 {
+            color: #D4AF37;
+            font-size: 1.6rem;
+            margin-bottom: 15px;
+        }
+
+        .final-line {
+            text-align: center;
+            margin-top: 80px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(212, 175, 55, 0.2);
+            font-style: italic;
+            font-size: 1.4rem;
+            color: #D4AF37;
+            letter-spacing: 0.5px;
+        }
+
+        .final-line br {
+            display: none;
+        }
+
+        @media (max-width: 768px) {
+            .final-line br {
+                display: block;
+            }
+            .final-line {
+                font-size: 1.2rem;
+            }
+            .about-content h2 {
+                font-size: 2rem;
+            }
+            .founders-grid, .core-values {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</body>
+</html>

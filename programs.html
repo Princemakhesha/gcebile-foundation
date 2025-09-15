@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="shortcut icon" type="image/png" href="assests/favicon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programs | Gcebile Dlamini Foundation</title>
+    <meta name="description" content="Discover how art, care, and community come together through our programs — transforming lives in Hillbrow, Durban, and beyond.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+  <style>
+                /* Preloader container */
+        #preloader {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.97);
+            /* White background with transparency */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            top: 13px;
+        }
+
+        /* Logo animation */
+        @keyframes pulseZoom {
+            0% {
+                transform: scale(1);
+                opacity: 1;
+            }
+
+            50% {
+                transform: scale(1.3);
+                opacity: 0.6;
+            }
+
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        /* Apply pulse & zoom effect */
+        #preloader img {
+            width: 150px;
+            height: auto;
+            animation: pulseZoom 2s ease-in-out infinite;
+        }
+
+        /* Hide the preloader after the content is loaded */
+        body.loaded #preloader {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <img src="assests/favicon.png" alt="Loading...">
+    </div>
+
+    <script>
+        // Add a dynamic timeout for hiding the preloader
+        window.addEventListener("load", function () {
+            const minLoadTime = 3000; // Minimum load time in milliseconds
+            setTimeout(function () {
+                document.body.classList.add('loaded');
+            }, minLoadTime); // Always wait at least 2 seconds
+        });
+    </script>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container flex">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Gcebile Dlamini Foundation Logo">
+            </a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="mission.html">Mission & Vision</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="get-involved.html">Get Involved</a></li>
+                    <li><a href="donate.html" class="btn btn-primary">Donate</a></li>
+                </ul>
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- BREADCRUMBS -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.html">Home</a> <span>›</span> Programs
+        </div>
+    </div>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero" style="background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.9)), url('images/hero.jpg'); height: 180px; display: flex; align-items: center; color: white; text-align: center;">
+        <div class="container">
+            <h1>Where Art Becomes Healing</h1>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <section class="programs-section" style="padding: 100px 0; background-color: #000000; color: #e0e0e0;">
+        <div class="container">
+            <div class="programs-content">
+
+                <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 50px; text-align: center;">
+                    We do not run programs.  
+                    We walk beside people — through music, movement, memory, and mutual care.
+                </p>
+
+                <h2>Education for All</h2>
+                <div class="program-card" id="education">
+                    <img src="images/hero.jpg" alt="Children learning theatre in a community hall" loading="lazy">
+                    <div class="program-text">
+                        <p>
+                            In Hillbrow’s backrooms and Durban’s informal settlements, children often have no books, no teachers, no safe space to be seen.  
+                            We meet them there.
+                        </p>
+                        <p>
+                            Through weekly theatre workshops, storytelling circles, and literacy nights, we help young people find their voice — not through exams, but through expression.  
+                            One child at a time, we turn silence into song.
+                        </p>
+                        <p>
+                            A girl who once hid behind her hair now leads a play about her mother’s migration.  
+                            A boy who couldn’t read now writes poems about his father’s absence.  
+                            This is not education.  
+                            This is reclamation.
+                        </p>
+                    </div>
+                </div>
+
+                <h2>Community Health</h2>
+               <div class="program-card" id="health">
+                    <img src="images/volunteer.jpg" alt="Health worker listening to a mother and child during a mobile clinic" loading="lazy">
+                    <div class="program-text">
+                        <p>
+                            When clinics are hours away — and transport costs more than food — health becomes a luxury.  
+                            We bring care to the doorstep.
+                        </p>
+                        <p>
+                            Our mobile health teams — nurses, counselors, and trained community members — visit homes, shelters, and street corners.  
+                            We offer HIV testing, maternal check-ups, mental health support, and nutrition talks — always paired with song or poetry.
+                        </p>
+                        <p>
+                            Because healing doesn’t happen in sterile rooms.  
+                            It happens when someone holds your hand and says, “I see you.”
+                        </p>
+                        <p>
+                            Last month, a grandmother brought her grandson to our clinic.  
+                            He hadn’t spoken since his parents died.  
+                            We played drums. He tapped his foot. Then he sang.  
+                            Three weeks later, he spoke his first word: *“Mama.”*
+                        </p>
+                    </div>
+                </div>
+
+                <h2>Economic Empowerment</h2>
+                <div class="program-card" id="economic">
+                    <img src="images/economic.jpg" alt="Women weaving baskets in a cooperative workshop" loading="lazy">
+                    <div class="program-text">
+                        <p>
+                            Poverty is not a lack of money.  
+                            It is a lack of dignity.
+                        </p>
+                        <p>
+                            We work with women who have survived violence, displacement, and loss — not to give them aid, but to restore their power.  
+                            Through our cooperatives, they learn to weave, sew, dye fabric, and sell their crafts — not to survive, but to thrive.
+                        </p>
+                        <p>
+                            One woman, Naledi, started with two needles and a roll of thread.  
+                            Now she employs six others.  
+                            She calls her group: *“The Hands That Remember.”*  
+                            Each basket carries a story — stitched in thread, woven in hope.
+                        </p>
+                        <p>
+                            We don’t give loans.  
+                            We give trust.  
+                            And then, we step back — so they can rise.
+                        </p>
+                    </div>
+                </div>
+
+                <h2>Our Approach</h2>
+                <p style="font-size: 1.1rem; line-height: 1.8; margin: 50px 0 60px; text-align: center; border-top: 1px solid rgba(212, 175, 55, 0.2); padding-top: 40px;">
+                    We do not measure success by numbers.  
+                    We measure it by moments:  
+                    <br>A laugh after years of silence.  
+                    A hand held in a dark room.  
+                    A child who believes they matter.
+                </p>
+
+                <h2>You Are Already Here</h2>
+                <p style="font-size: 1.3rem; line-height: 1.7; margin-top: 80px; text-align: center; font-style: italic; color: #D4AF37; border-top: 1px solid rgba(212, 175, 55, 0.2); padding-top: 40px;">
+                    You don’t need to fund us.<br>
+                    You don’t need to volunteer.<br>
+                    Just know this:<br>
+                    Wherever you are —  
+                    you are part of this story.
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-column">
+                <a href="index.html" class="logo footer-logo">
+                    <img src="images/logo.png" alt="Gcebile Dlamini Foundation Logo">
+                    <!-- <span>Gcebile Dlamini Foundation</span> -->
+                </a>
+                <p>Committed to empowering marginalized communities through education, health, and economic justice —
+                    rooted in compassion and local leadership.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/1Cvf7uAy1C/?mibextid=wwXIfr" aria-label="Facebook"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.tiktok.com/@gcebiledlaminifou?_t=ZS-8zkmNgkNmF6&_r=1" aria-label="TikTok"><i
+                            class="fab fa-tiktok"></i></a>
+                    <a href="https://www.instagram.com/gcebiledlaminifoundation?igsh=bXZoNGpqc3FtMzJw"
+                        aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="mission.html">Mission & Vision</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="get-involved.html">Get Involved</a></li>
+                    <li><a href="donate.html">Donate</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <address>
+                    159 North Road, Roseacre<br>
+                    Johannesburg<br>
+                    South Africa<br>
+                    2197<br>
+                    <br>
+                    Email: <a href="mailto:gcebile@gmail.com">gcebile@gmail.com</a><br>
+                    Phone: <a href="tel:+27311234567">+27 72 181 5005</a>
+                </address>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>
+                &copy; 2025 Gcebile Dlamini Foundation. All Rights Reserved. |
+                <a href="privacy.html">Privacy Policy</a> |
+                <a href="terms.html">Terms of Use</a>
+            </p>
+            <p class="attribution">
+                Made with <span class="heart">❤️</span> by
+                <a href="https://www.semtexagency.co.za/" target="_blank" rel="noopener noreferrer">Semtex Agency</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+    <style>
+        /* ===== PROGRAMS PAGE STYLING ===== */
+        .programs-section {
+            padding: 100px 0;
+            background-color: #000000;
+            color: #e0e0e0;
+        }
+
+        .programs-content h2 {
+            color: #D4AF37;
+            font-size: 2.2rem;
+            margin-bottom: 30px;
+            font-weight: 700;
+            letter-spacing: -0.2px;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+            padding-bottom: 10px;
+        }
+
+        .programs-content p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 25px;
+            color: #e0e0e0;
+        }
+
+        .program-card {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            margin: 60px 0;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+            padding-bottom: 50px;
+        }
+
+        .program-card img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: transform 0.5s ease;
+        }
+
+        .program-card img:hover {
+            transform: scale(1.02);
+        }
+
+        .program-text {
+            background: rgba(212, 175, 55, 0.05);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            border-radius: 12px;
+            padding: 35px;
+            margin-top: -10px;
+        }
+
+        .program-text p {
+            margin-bottom: 18px;
+            color: #e0e0e0;
+            font-size: 1.05rem;
+        }
+
+        .programs-content p:last-of-type {
+            margin-top: 80px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(212, 175, 55, 0.2);
+            font-style: italic;
+            color: #D4AF37;
+            font-size: 1.3rem;
+            text-align: center;
+            letter-spacing: 0.5px;
+        }
+
+        @media (max-width: 768px) {
+            .programs-content h2 {
+                font-size: 2rem;
+            }
+            .program-card {
+                gap: 20px;
+            }
+            .program-card img {
+                height: 300px;
+            }
+            .program-text {
+                padding: 25px;
+            }
+            .programs-content p:last-of-type {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</body>
+</html>
